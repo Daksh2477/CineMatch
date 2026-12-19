@@ -1,5 +1,8 @@
 # CineMatch
 
+![CineMatch CI](https://github.com/Daksh2477/CineMatch/actions/workflows/tests.yml/badge.svg)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+
 CineMatch is a full-stack movie discovery and recommendation platform built with React, Django REST Framework, SQLite, and scikit-learn.
 
 ## Features
@@ -27,8 +30,7 @@ CineMatch/
 ├── backend/
 ├── frontend/
 ├── docs/
-├── .github/workflows/
-└── screenshots/
+└── .github/workflows/
 ```
 
 ## Development Setup
@@ -48,6 +50,7 @@ py -3.13 -m venv .venv
 .venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 python manage.py migrate
+python manage.py load_sample_movies
 python manage.py runserver
 ```
 
